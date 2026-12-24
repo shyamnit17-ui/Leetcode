@@ -527,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0070-climbing-stairs](https://github.com/shyamnit17-ui/Leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/shyamnit17-ui/Leetcode/tree/master/0189-rotate-array) |
 | [0292-nim-game](https://github.com/shyamnit17-ui/Leetcode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/shyamnit17-ui/Leetcode/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/shyamnit17-ui/Leetcode/tree/master/0371-sum-of-two-integers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shyamnit17-ui/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shyamnit17-ui/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -568,6 +569,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/shyamnit17-ui/Leetcode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/shyamnit17-ui/Leetcode/tree/master/0319-bulb-switcher) |
 | [2396-strictly-palindromic-number](https://github.com/shyamnit17-ui/Leetcode/tree/master/2396-strictly-palindromic-number) |
 ## Game Theory
 |  |
