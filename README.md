@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0977-squares-of-a-sorted-array](https://github.com/shyamnit17-ui/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/shyamnit17-ui/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1019-next-greater-node-in-linked-list](https://github.com/shyamnit17-ui/Leetcode/tree/master/1019-next-greater-node-in-linked-list) |
+| [1037-valid-boomerang](https://github.com/shyamnit17-ui/Leetcode/tree/master/1037-valid-boomerang) |
 | [1052-grumpy-bookstore-owner](https://github.com/shyamnit17-ui/Leetcode/tree/master/1052-grumpy-bookstore-owner) |
 | [1089-duplicate-zeros](https://github.com/shyamnit17-ui/Leetcode/tree/master/1089-duplicate-zeros) |
 | [1260-shift-2d-grid](https://github.com/shyamnit17-ui/Leetcode/tree/master/1260-shift-2d-grid) |
@@ -567,6 +568,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0633-sum-of-square-numbers](https://github.com/shyamnit17-ui/Leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0877-stone-game](https://github.com/shyamnit17-ui/Leetcode/tree/master/0877-stone-game) |
 | [1006-clumsy-factorial](https://github.com/shyamnit17-ui/Leetcode/tree/master/1006-clumsy-factorial) |
+| [1037-valid-boomerang](https://github.com/shyamnit17-ui/Leetcode/tree/master/1037-valid-boomerang) |
 | [1137-n-th-tribonacci-number](https://github.com/shyamnit17-ui/Leetcode/tree/master/1137-n-th-tribonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/shyamnit17-ui/Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/shyamnit17-ui/Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -777,4 +779,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0622-design-circular-queue](https://github.com/shyamnit17-ui/Leetcode/tree/master/0622-design-circular-queue) |
+## Geometry
+|  |
+| ------- |
+| [1037-valid-boomerang](https://github.com/shyamnit17-ui/Leetcode/tree/master/1037-valid-boomerang) |
 <!---LeetCode Topics End-->
