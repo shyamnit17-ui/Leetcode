@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0035-search-insert-position](https://github.com/shyamnit17-ui/Leetcode/tree/master/0035-search-insert-position) |
 | [0037-sudoku-solver](https://github.com/shyamnit17-ui/Leetcode/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/shyamnit17-ui/Leetcode/tree/master/0041-first-missing-positive) |
+| [0048-rotate-image](https://github.com/shyamnit17-ui/Leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/shyamnit17-ui/Leetcode/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/shyamnit17-ui/Leetcode/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/shyamnit17-ui/Leetcode/tree/master/0055-jump-game) |
@@ -555,6 +556,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0002-add-two-numbers](https://github.com/shyamnit17-ui/Leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/shyamnit17-ui/Leetcode/tree/master/0007-reverse-integer) |
+| [0048-rotate-image](https://github.com/shyamnit17-ui/Leetcode/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/shyamnit17-ui/Leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/shyamnit17-ui/Leetcode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shyamnit17-ui/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -650,6 +652,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/shyamnit17-ui/Leetcode/tree/master/0037-sudoku-solver) |
+| [0048-rotate-image](https://github.com/shyamnit17-ui/Leetcode/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/shyamnit17-ui/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [1260-shift-2d-grid](https://github.com/shyamnit17-ui/Leetcode/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/shyamnit17-ui/Leetcode/tree/master/1267-count-servers-that-communicate) |
