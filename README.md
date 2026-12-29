@@ -360,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2262-total-appeal-of-a-string](https://github.com/shyamnit17-ui/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/shyamnit17-ui/Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/shyamnit17-ui/Leetcode/tree/master/2516-take-k-of-each-character-from-left-and-right) |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/shyamnit17-ui/Leetcode/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/shyamnit17-ui/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/shyamnit17-ui/Leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/shyamnit17-ui/Leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -436,6 +437,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2053-kth-distinct-string-in-an-array](https://github.com/shyamnit17-ui/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/shyamnit17-ui/Leetcode/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/shyamnit17-ui/Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/shyamnit17-ui/Leetcode/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/shyamnit17-ui/Leetcode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shyamnit17-ui/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
@@ -670,6 +672,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0303-range-sum-query-immutable](https://github.com/shyamnit17-ui/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0622-design-circular-queue](https://github.com/shyamnit17-ui/Leetcode/tree/master/0622-design-circular-queue) |
 | [0707-design-linked-list](https://github.com/shyamnit17-ui/Leetcode/tree/master/0707-design-linked-list) |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/shyamnit17-ui/Leetcode/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 ## Backtracking
 |  |
 | ------- |
@@ -792,8 +795,13 @@ A collection of LeetCode questions to ace the coding interview!
 | [0232-implement-queue-using-stacks](https://github.com/shyamnit17-ui/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0622-design-circular-queue](https://github.com/shyamnit17-ui/Leetcode/tree/master/0622-design-circular-queue) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/shyamnit17-ui/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/shyamnit17-ui/Leetcode/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 ## Geometry
 |  |
 | ------- |
 | [1037-valid-boomerang](https://github.com/shyamnit17-ui/Leetcode/tree/master/1037-valid-boomerang) |
+## Data Stream
+|  |
+| ------- |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/shyamnit17-ui/Leetcode/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 <!---LeetCode Topics End-->
