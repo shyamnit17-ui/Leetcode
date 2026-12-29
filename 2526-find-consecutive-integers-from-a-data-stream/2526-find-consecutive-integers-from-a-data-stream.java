@@ -1,6 +1,5 @@
 class DataStream {
-    Queue<Integer> q = new ArrayDeque<>();
-    HashMap<Integer, Integer> map = new HashMap<>();
+    int count=0;
     int value;
     int k;
 
@@ -10,27 +9,26 @@ class DataStream {
     }
 
     public boolean consec(int num) {
-        if (q.size() < k - 1) {
-            q.add(num);
-            map.put(num, map.getOrDefault(num, 0) + 1);
-            return false;
-        } else if (q.size() == k - 1) {
-            q.add(num);
-            map.put(num, map.getOrDefault(num, 0) + 1);
-            if (map.getOrDefault(value, 0) == k) {
-                return true;
+        if(count<k-1){
+            if(num==value){
+                count++;
+            }
+            else{
+                count=0;
             }
             return false;
-        } else if (q.size() > k - 1) {
-            int removed = q.remove();
-            map.put(removed, map.getOrDefault(removed, 0) - 1);
-            q.add(num);
-            map.put(num, map.getOrDefault(num, 0) + 1);
-
-            if (map.getOrDefault(value, 0) == k) {
-                return true;
+        }
+        else if(count>=k-1){
+            if(num==value){
+                count++;
             }
             else {
+                count=0;
+            }
+            if(count>=k){
+                return true;
+            }
+            else{
                 return false;
             }
         }
