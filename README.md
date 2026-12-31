@@ -372,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/shyamnit17-ui/Leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shyamnit17-ui/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/shyamnit17-ui/Leetcode/tree/master/3731-find-missing-elements) |
+| [3829-design-ride-sharing-system](https://github.com/shyamnit17-ui/Leetcode/tree/master/3829-design-ride-sharing-system) |
 | [3842-toggle-light-bulbs](https://github.com/shyamnit17-ui/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
@@ -677,6 +678,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0622-design-circular-queue](https://github.com/shyamnit17-ui/Leetcode/tree/master/0622-design-circular-queue) |
 | [0707-design-linked-list](https://github.com/shyamnit17-ui/Leetcode/tree/master/0707-design-linked-list) |
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/shyamnit17-ui/Leetcode/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
+| [3829-design-ride-sharing-system](https://github.com/shyamnit17-ui/Leetcode/tree/master/3829-design-ride-sharing-system) |
 ## Backtracking
 |  |
 | ------- |
@@ -801,6 +803,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/shyamnit17-ui/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/shyamnit17-ui/Leetcode/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/shyamnit17-ui/Leetcode/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+| [3829-design-ride-sharing-system](https://github.com/shyamnit17-ui/Leetcode/tree/master/3829-design-ride-sharing-system) |
 ## Geometry
 |  |
 | ------- |
@@ -809,6 +812,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/shyamnit17-ui/Leetcode/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
+| [3829-design-ride-sharing-system](https://github.com/shyamnit17-ui/Leetcode/tree/master/3829-design-ride-sharing-system) |
 ## Graph Theory
 |  |
 | ------- |
