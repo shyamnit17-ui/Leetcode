@@ -414,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/shyamnit17-ui/Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shyamnit17-ui/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2262-total-appeal-of-a-string](https://github.com/shyamnit17-ui/Leetcode/tree/master/2262-total-appeal-of-a-string) |
+| [2296-design-a-text-editor](https://github.com/shyamnit17-ui/Leetcode/tree/master/2296-design-a-text-editor) |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/shyamnit17-ui/Leetcode/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 | [2678-number-of-senior-citizens](https://github.com/shyamnit17-ui/Leetcode/tree/master/2678-number-of-senior-citizens) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/shyamnit17-ui/Leetcode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -550,6 +551,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2000-reverse-prefix-of-word](https://github.com/shyamnit17-ui/Leetcode/tree/master/2000-reverse-prefix-of-word) |
 | [2104-sum-of-subarray-ranges](https://github.com/shyamnit17-ui/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/shyamnit17-ui/Leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2296-design-a-text-editor](https://github.com/shyamnit17-ui/Leetcode/tree/master/2296-design-a-text-editor) |
 | [2487-remove-nodes-from-linked-list](https://github.com/shyamnit17-ui/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 | [3174-clear-digits](https://github.com/shyamnit17-ui/Leetcode/tree/master/3174-clear-digits) |
 ## Monotonic Stack
@@ -643,6 +645,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1688-count-of-matches-in-tournament](https://github.com/shyamnit17-ui/Leetcode/tree/master/1688-count-of-matches-in-tournament) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/shyamnit17-ui/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1701-average-waiting-time](https://github.com/shyamnit17-ui/Leetcode/tree/master/1701-average-waiting-time) |
+| [2296-design-a-text-editor](https://github.com/shyamnit17-ui/Leetcode/tree/master/2296-design-a-text-editor) |
 | [2460-apply-operations-to-an-array](https://github.com/shyamnit17-ui/Leetcode/tree/master/2460-apply-operations-to-an-array) |
 | [3174-clear-digits](https://github.com/shyamnit17-ui/Leetcode/tree/master/3174-clear-digits) |
 | [3498-reverse-degree-of-a-string](https://github.com/shyamnit17-ui/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
@@ -680,6 +683,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0303-range-sum-query-immutable](https://github.com/shyamnit17-ui/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0622-design-circular-queue](https://github.com/shyamnit17-ui/Leetcode/tree/master/0622-design-circular-queue) |
 | [0707-design-linked-list](https://github.com/shyamnit17-ui/Leetcode/tree/master/0707-design-linked-list) |
+| [2296-design-a-text-editor](https://github.com/shyamnit17-ui/Leetcode/tree/master/2296-design-a-text-editor) |
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/shyamnit17-ui/Leetcode/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [3829-design-ride-sharing-system](https://github.com/shyamnit17-ui/Leetcode/tree/master/3829-design-ride-sharing-system) |
 ## Backtracking
@@ -748,6 +752,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/shyamnit17-ui/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/shyamnit17-ui/Leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/shyamnit17-ui/Leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2296-design-a-text-editor](https://github.com/shyamnit17-ui/Leetcode/tree/master/2296-design-a-text-editor) |
 | [2487-remove-nodes-from-linked-list](https://github.com/shyamnit17-ui/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/shyamnit17-ui/Leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Recursion
@@ -821,4 +826,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/shyamnit17-ui/Leetcode/tree/master/1791-find-center-of-star-graph) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [2296-design-a-text-editor](https://github.com/shyamnit17-ui/Leetcode/tree/master/2296-design-a-text-editor) |
 <!---LeetCode Topics End-->
