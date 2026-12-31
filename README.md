@@ -809,4 +809,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/shyamnit17-ui/Leetcode/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/shyamnit17-ui/Leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
